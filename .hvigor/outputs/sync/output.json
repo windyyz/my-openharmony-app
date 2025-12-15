@@ -1,0 +1,184 @@
+{
+  "ohos-module-entry": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build",
+    "DEPENDENCY_INFO": {},
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\src\\main",
+        "RESOURCES_PATH": [
+          "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\hap_metadata\\default\\output_metadata.json"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\build\\default\\intermediates\\hap_metadata\\ohosTest\\output_metadata.json"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {},
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    }
+  },
+  "ohos-project": {
+    "SELECT_PRODUCT_NAME": "default",
+    "MODULE_BUILD_DIR": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\build",
+    "BUNDLE_NAME": "com.example.sudoku_selffilling_practice",
+    "BUILD_PATH": {
+      "OUTPUT_PATH": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\build\\outputs\\default"
+    },
+    "MODULES": [
+      {
+        "name": "entry",
+        "srcPath": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default"
+            ]
+          }
+        ],
+        "belongProjectPath": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice"
+      }
+    ],
+    "PROFILE_OPT": {
+      "app": {
+        "signingConfigs": [
+          {
+            "name": "default",
+            "material": {
+              "certpath": "C:/Users/36774/.ohos/config/openharmony/default_Sudoku_selffilling_practice_t3zLTNYwMjpY8KGd4zEqu-Cbn1AClgEJ_1WTSlwznOs=.cer",
+              "storePassword": "0000001BCA634684142A40B647905B887552A76891DEC4DB90D4147DC3DC8812F50FE0756250078ACAAC4F",
+              "keyAlias": "debugKey",
+              "keyPassword": "0000001B37F440163F175B6023E5B69D2BEA82394BDB9E28617AFF0F94B1E73E1777E81561C14137D23051",
+              "profile": "C:/Users/36774/.ohos/config/openharmony/default_Sudoku_selffilling_practice_t3zLTNYwMjpY8KGd4zEqu-Cbn1AClgEJ_1WTSlwznOs=.p7b",
+              "signAlg": "SHA256withECDSA",
+              "storeFile": "C:/Users/36774/.ohos/config/openharmony/default_Sudoku_selffilling_practice_t3zLTNYwMjpY8KGd4zEqu-Cbn1AClgEJ_1WTSlwznOs=.p12"
+            }
+          }
+        ],
+        "products": [
+          {
+            "name": "default",
+            "signingConfig": "default",
+            "compileSdkVersion": 12,
+            "compatibleSdkVersion": 12,
+            "runtimeOS": "OpenHarmony",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              }
+            }
+          }
+        ],
+        "buildModeSet": [
+          {
+            "name": "debug"
+          },
+          {
+            "name": "release"
+          }
+        ]
+      },
+      "modules": [
+        {
+          "name": "entry",
+          "srcPath": "./entry",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CONFIG_PROPERTIES": {
+      "enableSignTask": true,
+      "skipNativeIncremental": false,
+      "hvigor.keepDependency": true
+    },
+    "OVERALL_PROJECT_PATHS": [
+      "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice"
+    ]
+  },
+  "version": 1
+}

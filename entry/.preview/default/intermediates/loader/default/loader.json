@@ -1,0 +1,23 @@
+{
+  "modulePathMap": {
+    "entry": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry"
+  },
+  "compileMode": "esmodule",
+  "projectRootPath": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice",
+  "nodeModulesPath": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\.preview\\default\\intermediates\\loader_out\\default\\node_modules",
+  "byteCodeHarInfo": {},
+  "declarationEntry": [],
+  "moduleName": "entry",
+  "hspNameOhmMap": {},
+  "harNameOhmMap": {},
+  "packageManagerType": "ohpm",
+  "compileEntry": [],
+  "otherCompileFiles": [],
+  "dynamicImportLibInfo": {},
+  "routerMap": [],
+  "hspResourcesMap": {},
+  "updateVersionInfo": {},
+  "anBuildOutPut": "C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\entry\\.preview\\default\\intermediates\\loader_out\\default\\an\\arm64-v8a",
+  "anBuildMode": "type",
+  "buildConfigPath": ".preview\\config\\buildConfig.json"
+}

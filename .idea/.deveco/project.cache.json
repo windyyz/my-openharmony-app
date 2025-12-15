@@ -1,0 +1,16 @@
+{
+	"BuildOptions":{
+		"BUNDLE_NAME":"com.example.sudoku_selffilling_practice",
+		"SELECT_BUILD_MODE":"",
+		"BUILD_PATH":{
+			"OUTPUT_PATH":"C:\\Users\\36774\\DevEcoStudioProjects\\Sudoku_selffilling_practice\\build\\outputs\\default"
+		},
+		"SELECT_BUILD_PRODUCT":"default"
+	},
+	"CommonInfo":{
+		"crossplatform.projectType":"",
+		"project.ide.version":"5.0.5.310",
+		"current.select.product":"default",
+		"current.select.buildMode":""
+	}
+}

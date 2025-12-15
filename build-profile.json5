@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/36774/.ohos/config/openharmony/default_Sudoku_selffilling_practice_t3zLTNYwMjpY8KGd4zEqu-Cbn1AClgEJ_1WTSlwznOs=.cer",
+          "storePassword": "0000001BCA634684142A40B647905B887552A76891DEC4DB90D4147DC3DC8812F50FE0756250078ACAAC4F",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B37F440163F175B6023E5B69D2BEA82394BDB9E28617AFF0F94B1E73E1777E81561C14137D23051",
+          "profile": "C:/Users/36774/.ohos/config/openharmony/default_Sudoku_selffilling_practice_t3zLTNYwMjpY8KGd4zEqu-Cbn1AClgEJ_1WTSlwznOs=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/36774/.ohos/config/openharmony/default_Sudoku_selffilling_practice_t3zLTNYwMjpY8KGd4zEqu-Cbn1AClgEJ_1WTSlwznOs=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
